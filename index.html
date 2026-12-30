@@ -13,6 +13,7 @@
   <title>Oil Hunter — Fuel the run. Face the giants.</title>
   <link rel="icon" href="assets/icon.png" type="image/png">
   <link rel="stylesheet" href="styles.css">
+  <script src="store-links.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -22,7 +23,7 @@
       <a href="#gameplay">Gameplay</a>
       <a href="#bosses">Bosses</a>
       <a href="#garage">Garage</a>
-      <a class="nav-cta" href="https://apps.apple.com/us/app/oil-hunter/id6834945268">Get the game</a>
+      <a class="nav-cta" href="#download">Get the game</a>
     </nav>
   </header>
 
@@ -32,9 +33,9 @@
         <span class="eyebrow"><span class="spark"></span> A COLORFUL ARCADE DRIVING GAME</span>
         <h1 id="hero-title">FUEL THE RUN.<br><em>FACE THE GIANTS.</em></h1>
         <p>Collect oil, leap to the next platform, and keep your little car moving through a world full of big surprises.</p>
-        <div class="hero-actions">
-          <a class="button button-primary" href="https://apps.apple.com/us/app/oil-hunter/id6834945268">Download on the App Store</a>
-          <a class="button button-ghost" href="#gameplay">See the game</a>
+        <div class="store-buttons" aria-label="Download Oil Hunter">
+          <a class="button button-primary store-button" href="https://apps.apple.com/us/app/oil-hunter/id6834945268"><span class="store-kicker">Download on the</span><strong class="store-name">App Store</strong></a>
+          <a class="button store-button store-android is-disabled" data-google-play aria-disabled="true" aria-label="Google Play coming soon"><span class="store-kicker">Coming Soon</span><strong class="store-name">Google Play</strong></a>
         </div>
         <p class="hero-footnote">Free to play on iPhone and iPad · Optional in-app purchases</p>
       </div>
@@ -99,10 +100,13 @@
       </div>
     </section>
 
-    <section class="closing" aria-labelledby="closing-title">
+    <section class="closing" id="download" aria-labelledby="closing-title">
       <img src="assets/icon.png" alt="Oil Hunter app icon" width="116" height="116" loading="lazy">
       <div><span class="eyebrow">READY TO DRIVE?</span><h2 id="closing-title">The next stage is waiting.</h2><p>Start your oil hunt today.</p></div>
-      <a class="button button-primary" href="https://apps.apple.com/us/app/oil-hunter/id6834945268">Get Oil Hunter</a>
+      <div class="store-buttons" aria-label="Download Oil Hunter">
+        <a class="button button-primary store-button" href="https://apps.apple.com/us/app/oil-hunter/id6834945268"><span class="store-kicker">Download on the</span><strong class="store-name">App Store</strong></a>
+        <a class="button store-button store-android is-disabled" data-google-play aria-disabled="true" aria-label="Google Play coming soon"><span class="store-kicker">Coming Soon</span><strong class="store-name">Google Play</strong></a>
+      </div>
     </section>
   </main>
 
